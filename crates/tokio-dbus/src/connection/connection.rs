@@ -88,12 +88,16 @@ impl Connection {
     pub(crate) fn new(auth: AuthKind, transport: Transport) -> io::Result<Self> {
         transport.set_nonblocking(true)?;
 
+        // SAFETY: `Transport` owns its `UnixStream` and never replaces it, so
+        // `as_raw_fd()` returns the same open descriptor until it is dropped.
+        let transport = unsafe { AsyncFd::register(transport)? };
+
         Ok(Self {
             state: match auth {
                 AuthKind::Uid => ConnectionState::Sasl(Sasl::Stage(true, SaslStage::Auth)),
                 AuthKind::None => ConnectionState::Sasl(Sasl::Stage(true, SaslStage::Begin)),
             },
-            transport: AsyncFd::new(transport)?,
+            transport,
         })
     }
 
