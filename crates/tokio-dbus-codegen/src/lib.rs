@@ -21,10 +21,10 @@
 //!
 //! ```toml
 //! [dependencies]
-//! tokio-dbus-runtime = "0.2.3"
+//! tokio-dbus-runtime = "0.2.4"
 //!
 //! [build-dependencies]
-//! tokio-dbus-codegen = "0.2.3"
+//! tokio-dbus-codegen = "0.2.4"
 //! ```
 //!
 //! Then write a `build.rs` which names the interface files to read and what to
