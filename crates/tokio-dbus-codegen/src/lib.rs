@@ -10,9 +10,7 @@
 //! [`tokio_dbus_runtime::Connection`], which both crates a consumer needs to
 //! depend on.
 //!
-//! [`HashMap`]: https://doc.rust-lang.org/std/collections/struct.HashMap.html
-//! [`String`]: https://doc.rust-lang.org/std/string/struct.String.html
-//! [`Vec`]: https://doc.rust-lang.org/std/vec/struct.Vec.html
+//! [`HashMap`]: std::collections::HashMap
 //! [`tokio_dbus_runtime::Connection`]: https://docs.rs/tokio-dbus-runtime
 //!
 //! <br>
@@ -91,20 +89,10 @@
 //! | `(T1 T2)`   | `(T1, T2)`                      |
 //!
 //! Client methods take the borrowed form of each argument where borrowing is
-//! free, so an `s` is passed as a [`&str`] and an `as` as a `&[String]`.
+//! free, so an `s` is passed as a [`&str`](str) and an `as` as a `&[String]`.
 //!
 //! Passing a file descriptor (`h`) is not supported.
 //!
-//! [`u8`]: https://doc.rust-lang.org/std/primitive.u8.html
-//! [`bool`]: https://doc.rust-lang.org/std/primitive.bool.html
-//! [`i16`]: https://doc.rust-lang.org/std/primitive.i16.html
-//! [`u16`]: https://doc.rust-lang.org/std/primitive.u16.html
-//! [`i32`]: https://doc.rust-lang.org/std/primitive.i32.html
-//! [`u32`]: https://doc.rust-lang.org/std/primitive.u32.html
-//! [`i64`]: https://doc.rust-lang.org/std/primitive.i64.html
-//! [`u64`]: https://doc.rust-lang.org/std/primitive.u64.html
-//! [`f64`]: https://doc.rust-lang.org/std/primitive.f64.html
-//! [`&str`]: https://doc.rust-lang.org/std/primitive.str.html
 
 #![deny(missing_docs)]
 

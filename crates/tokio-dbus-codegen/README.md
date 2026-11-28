@@ -14,8 +14,6 @@ The generated code speaks in owned Rust types [`String`], [`Vec`], and
 depend on.
 
 [`HashMap`]: https://doc.rust-lang.org/std/collections/struct.HashMap.html
-[`String`]: https://doc.rust-lang.org/std/string/struct.String.html
-[`Vec`]: https://doc.rust-lang.org/std/vec/struct.Vec.html
 [`tokio_dbus_runtime::Connection`]: https://docs.rs/tokio-dbus-runtime
 
 <br>
@@ -70,8 +68,8 @@ holding:
   routes an incoming call to it. `dispatch()` also answers
   `org.freedesktop.DBus.Properties` for the interface.
 
-[`client()`]: https://docs.rs/tokio-dbus-codegen/0.2.4/tokio_dbus_codegen/struct.Builder.html#method.client
-[`server()`]: https://docs.rs/tokio-dbus-codegen/0.2.4/tokio_dbus_codegen/struct.Builder.html#method.server
+[`client()`]: https://docs.rs/tokio-dbus-codegen/latest/tokio_dbus_codegen/struct.Builder.html#method.client
+[`server()`]: https://docs.rs/tokio-dbus-codegen/latest/tokio_dbus_codegen/struct.Builder.html#method.server
 
 <br>
 
@@ -94,10 +92,12 @@ holding:
 | `(T1 T2)`   | `(T1, T2)`                      |
 
 Client methods take the borrowed form of each argument where borrowing is
-free, so an `s` is passed as a [`&str`] and an `as` as a `&[String]`.
+free, so an `s` is passed as a [`&str`][str] and an `as` as a `&[String]`.
 
 Passing a file descriptor (`h`) is not supported.
 
+[`String`]: https://doc.rust-lang.org/std/string/struct.String.html
+[`Vec`]: https://doc.rust-lang.org/std/vec/struct.Vec.html
 [`u8`]: https://doc.rust-lang.org/std/primitive.u8.html
 [`bool`]: https://doc.rust-lang.org/std/primitive.bool.html
 [`i16`]: https://doc.rust-lang.org/std/primitive.i16.html
@@ -107,4 +107,4 @@ Passing a file descriptor (`h`) is not supported.
 [`i64`]: https://doc.rust-lang.org/std/primitive.i64.html
 [`u64`]: https://doc.rust-lang.org/std/primitive.u64.html
 [`f64`]: https://doc.rust-lang.org/std/primitive.f64.html
-[`&str`]: https://doc.rust-lang.org/std/primitive.str.html
+[str]: https://doc.rust-lang.org/std/primitive.str.html
