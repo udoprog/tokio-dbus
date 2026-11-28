@@ -11,6 +11,8 @@
 //! depend on.
 //!
 //! [`HashMap`]: https://doc.rust-lang.org/std/collections/struct.HashMap.html
+//! [`String`]: https://doc.rust-lang.org/std/string/struct.String.html
+//! [`Vec`]: https://doc.rust-lang.org/std/vec/struct.Vec.html
 //! [`tokio_dbus_runtime::Connection`]: https://docs.rs/tokio-dbus-runtime
 //!
 //! <br>
@@ -65,8 +67,8 @@
 //!   routes an incoming call to it. `dispatch()` also answers
 //!   `org.freedesktop.DBus.Properties` for the interface.
 //!
-//! [`client()`]: https://docs.rs/tokio-dbus-codegen/latest/tokio_dbus_codegen/struct.Builder.html#method.client
-//! [`server()`]: https://docs.rs/tokio-dbus-codegen/latest/tokio_dbus_codegen/struct.Builder.html#method.server
+//! [`client()`]: Builder::client
+//! [`server()`]: Builder::server
 //!
 //! <br>
 //!
@@ -92,6 +94,17 @@
 //! free, so an `s` is passed as a [`&str`] and an `as` as a `&[String]`.
 //!
 //! Passing a file descriptor (`h`) is not supported.
+//!
+//! [`u8`]: https://doc.rust-lang.org/std/primitive.u8.html
+//! [`bool`]: https://doc.rust-lang.org/std/primitive.bool.html
+//! [`i16`]: https://doc.rust-lang.org/std/primitive.i16.html
+//! [`u16`]: https://doc.rust-lang.org/std/primitive.u16.html
+//! [`i32`]: https://doc.rust-lang.org/std/primitive.i32.html
+//! [`u32`]: https://doc.rust-lang.org/std/primitive.u32.html
+//! [`i64`]: https://doc.rust-lang.org/std/primitive.i64.html
+//! [`u64`]: https://doc.rust-lang.org/std/primitive.u64.html
+//! [`f64`]: https://doc.rust-lang.org/std/primitive.f64.html
+//! [`&str`]: https://doc.rust-lang.org/std/primitive.str.html
 
 #![deny(missing_docs)]
 

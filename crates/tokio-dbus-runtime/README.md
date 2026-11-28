@@ -14,6 +14,8 @@ a variant. That convenience is paid for with a copy of every message which
 crosses the boundary, so reach for the low level API when that matters.
 
 [`HashMap`]: https://doc.rust-lang.org/std/collections/struct.HashMap.html
+[`String`]: https://doc.rust-lang.org/std/string/struct.String.html
+[`Vec`]: https://doc.rust-lang.org/std/vec/struct.Vec.html
 [`tokio-dbus-codegen`]: https://docs.rs/tokio-dbus-codegen
 [`tokio-dbus`]: https://docs.rs/tokio-dbus
 
@@ -45,3 +47,5 @@ let reply = c
 let owner = reply.read::<String>()?;
 println!("{owner}");
 ```
+
+[`Value`]: https://docs.rs/tokio-dbus-runtime/0.2.4/tokio_dbus_runtime/enum.Value.html

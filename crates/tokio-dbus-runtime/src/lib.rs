@@ -11,6 +11,8 @@
 //! crosses the boundary, so reach for the low level API when that matters.
 //!
 //! [`HashMap`]: https://doc.rust-lang.org/std/collections/struct.HashMap.html
+//! [`String`]: https://doc.rust-lang.org/std/string/struct.String.html
+//! [`Vec`]: https://doc.rust-lang.org/std/vec/struct.Vec.html
 //! [`tokio-dbus-codegen`]: https://docs.rs/tokio-dbus-codegen
 //! [`tokio-dbus`]: https://docs.rs/tokio-dbus
 //!
