@@ -12,6 +12,10 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  RUSTFLAGS: -D warnings
+  RUSTDOCFLAGS: -D warnings
+
 jobs:
   msrv:
     runs-on: ubuntu-latest
@@ -35,7 +39,7 @@ jobs:
     - uses: dtolnay/rust-toolchain@stable
       with:
         components: clippy
-    - run: cargo clippy --workspace --all-features --all-targets -- -D warnings
+    - run: cargo clippy --workspace --all-features --all-targets
 
   features:
     runs-on: ubuntu-latest
@@ -44,11 +48,11 @@ jobs:
     - uses: dtolnay/rust-toolchain@stable
       with:
         components: clippy
-    - run: cargo clippy -p tokio-dbus-core --no-default-features -- -D warnings
-    - run: cargo clippy -p tokio-dbus --no-default-features -- -D warnings
-    - run: cargo clippy -p tokio-dbus --no-default-features --features alloc -- -D warnings
-    - run: cargo clippy -p tokio-dbus --no-default-features --features alloc,std -- -D warnings
-    - run: cargo clippy -p tokio-dbus --no-default-features --features alloc,std,libc -- -D warnings
+    - run: cargo clippy -p tokio-dbus-core --no-default-features
+    - run: cargo clippy -p tokio-dbus --no-default-features
+    - run: cargo clippy -p tokio-dbus --no-default-features --features alloc
+    - run: cargo clippy -p tokio-dbus --no-default-features --features alloc,std
+    - run: cargo clippy -p tokio-dbus --no-default-features --features alloc,std,libc
 
   rustfmt:
     runs-on: ubuntu-latest
